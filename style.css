@@ -1,0 +1,231 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  color: #333;
+  line-height: 1.6;
+}
+
+/* COMMON */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.3rem;
+  margin-bottom: 40px;
+}
+
+/* HEADER */
+.header {
+  background: #111;
+  padding: 15px 0;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #ff9800;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+}
+
+.menu li a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.menu li a:hover {
+  color: #ff9800;
+}
+
+/* HERO */
+.hero {
+  height: 85vh;
+  background: linear-gradient(to right, #ff9800, #ff5722);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-image: url("images/Banner.jpeg");
+}
+
+.hero-box {
+  color: white;
+}
+
+.hero-box h2 {
+  font-size: 3rem;
+}
+
+.hero-box p {
+  margin: 15px 0;
+  font-size: 1.2rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #111;
+  color: white;
+  padding: 12px 35px;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+  color: #ff5722;
+}
+
+/* DISHES */
+.dishes {
+  padding: 70px 0;
+  background: #f9f9f9;
+}
+
+.dish-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.dish-card {
+  background: white;
+  padding: 30px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: 0.4s;
+}
+
+.dish-card:hover {
+  transform: translateY(-12px);
+  background: #ff5722;
+  color: white;
+}
+
+.dish-card h3 {
+  margin-bottom: 10px;
+}
+
+/* GALLERY */
+.gallery {
+  padding: 70px 0;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.img-box {
+  height: 100px;
+  width: 100%;
+  margin-bottom: 10px;
+  background: #ff9800;
+  color: white;
+  border-radius: 15px;
+  font-size: 1.2rem;
+  transition: 0.4s;
+  overflow: hidden;
+  object-fit: cover;
+}
+.dish-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.img-box:hover {
+  transform: scale(1.08);
+  background: #ff5722;
+}
+
+/* CONTACT */
+.contact {
+  padding: 70px 0;
+  background: #f9f9f9;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #ff5722;
+  outline: none;
+}
+
+.contact-form button {
+  background: #ff5722;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #e64a19;
+}
+
+/* FOOTER */
+.footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+  }
+
+  .menu {
+    flex-direction: column;
+    margin-top: 10px;
+  }
+
+  .menu li a {
+    margin: 10px 0;
+  }
+
+  .hero-box h2 {
+    font-size: 2.2rem;
+  }
+}
